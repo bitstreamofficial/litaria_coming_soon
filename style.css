@@ -1,0 +1,157 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', Arial, sans-serif;
+    background: #f5f5f5;
+    min-height: 100vh;
+    color: #232526;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    background: #fff;
+    box-shadow: 0 8px 32px 0 rgba(44, 47, 51, 0.10);
+    border-radius: 20px;
+    padding: 40px 24px 24px 24px;
+    max-width: 400px;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.logo {
+    width: 80px;
+    max-width: 40vw;
+    height: auto;
+    margin-bottom: 24px;
+    filter: drop-shadow(0 2px 8px rgba(0,0,0,0.2));
+}
+
+h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    letter-spacing: 2px;
+    color: #232526;
+    text-shadow: 0 2px 8px rgba(44,47,51,0.08);
+}
+
+.subheading {
+    font-size: 1.1rem;
+    margin-bottom: 32px;
+    color: #414345;
+    text-shadow: 0 1px 4px rgba(44,47,51,0.08);
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin-bottom: 32px;
+}
+
+.time {
+    background: #f5f5f5;
+    border-radius: 12px;
+    padding: 16px 10px;
+    min-width: 60px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.time span {
+    display: block;
+}
+
+.time .label {
+    font-size: 0.8rem;
+    color: #414345;
+    margin-top: 6px;
+}
+
+#live-message {
+    color: #232526;
+    margin-top: 32px;
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+footer {
+    margin-top: 32px;
+    font-size: 0.95rem;
+    color: #414345;
+    text-align: center;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.social-links a {
+    margin: 0 6px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.social-links img {
+    width: 22px;
+    height: 22px;
+    filter: drop-shadow(0 1px 4px rgba(0,0,0,0.2));
+    transition: filter 0.2s;
+}
+
+.social-links img:hover {
+    filter: drop-shadow(0 2px 8px #1da1f2);
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 16px 4vw 12px 4vw;
+        max-width: 98vw;
+        border-radius: 12px;
+    }
+    .logo {
+        width: 60px;
+        max-width: 28vw;
+        margin-bottom: 16px;
+    }
+    h1 {
+        font-size: 1.5rem;
+        margin-bottom: 8px;
+    }
+    .subheading {
+        font-size: 1rem;
+        margin-bottom: 20px;
+    }
+    .countdown {
+        gap: 6px;
+        margin-bottom: 20px;
+    }
+    .time {
+        min-width: 38px;
+        padding: 8px 2px;
+        font-size: 0.95rem;
+    }
+    .footer-content {
+        font-size: 0.85rem;
+        gap: 4px;
+    }
+    .social-links img {
+        width: 18px;
+        height: 18px;
+    }
+}
